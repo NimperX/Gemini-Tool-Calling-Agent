@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Virtual environment
+tool-calling/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
